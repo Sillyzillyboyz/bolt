@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Send Message</title>
+    <style>
+        /* This makes the page fill the screen and centers everything */
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f4f4f9;
+            font-family: Arial, sans-serif;
+        }
+
+        /* This styles the big button */
+        .msg-button {
+            display: inline-block;
+            background-color: #007bff; /* Blue color */
+            color: white;
+            padding: 30px 60px; /* Makes the button big */
+            font-size: 24px;    /* Large text */
+            text-decoration: none;
+            border-radius: 50px; /* Rounded corners */
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        /* Adds a nice effect when you hover or click */
+        .msg-button:hover {
+            background-color: #0056b3; /* Darker blue on hover */
+            transform: scale(1.05);    /* Grows slightly */
+        }
+
+        .msg-button:active {
+            transform: scale(0.95);    /* Shrinks slightly when clicked */
+        }
+    </style>
+</head>
+<body>
+
+    <a href="sms:+66800219535" class="msg-button">
+        Text Me Now
+    </a>
+
+</body>
+</html>
